@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<!-- Inicio del documento HTML y se especifica que el idioma es español -->
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Permite usar tildes, eñes y caracteres especiales -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Hace que la web se adapte mejor a pantallas pequeñas -->
+
+  <title>CODEFIT</title>
+  <!-- Título que aparece en la pestaña del navegador -->
+
+  <link rel="stylesheet" href="css/estilos.css">
+  <!-- Conecta este archivo HTML con el archivo CSS -->
+</head>
+
+<body>
+  <!-- Aquí comienza todo el contenido visible de la página -->
+
+  <header class="header">
+    <!-- Encabezado principal de la página -->
+
+    <a href="#inicio" class="logo">CODEFIT</a>
+    <!-- Logo de la página.
+         También funciona como enlace para volver al inicio -->
+
+    <nav class="menu">
+      <!-- Menú de navegación principal -->
+
+      <ul>
+        <!-- Lista desordenada para los enlaces del menú -->
+
+        <li><a href="#inicio">Inicio</a></li>
+        <!-- Enlace que lleva a la sección inicio -->
+
+        <li><a href="#servicios">Servicios</a></li>
+        <!-- Enlace que lleva a la sección servicios -->
+
+        <li><a href="#equipo">Equipo</a></li>
+        <!-- Enlace que lleva a la sección equipo -->
+
+        <li><a href="#contacto">Contacto</a></li>
+        <!-- Enlace que lleva a la sección contacto -->
+      </ul>
+    </nav>
+
+    <a href="#contacto" class="btn">Agenda gratis</a>
+    <!-- Botón que lleva directamente a la sección contacto -->
+  </header>
+
+  <main>
+    <!-- Contenido principal de la página -->
+
+    <section class="hero" id="inicio">
+      <!-- Sección principal o portada de la web -->
+      <!-- Tiene id="inicio" para que el menú pueda llegar aquí -->
+
+      <div class="hero-texto">
+        <!-- Bloque de texto del hero -->
+
+        <h1>Entrena con método. Resultados con lógica.</h1>
+        <!-- Título principal de la página -->
+
+        <p>
+          Planes de entrenamiento personalizados para ayudarte a mejorar
+          tu fuerza, condición física y bienestar.
+        </p>
+        <!-- Texto descriptivo del negocio o proyecto -->
+
+        <a href="#contacto" class="btn">Comenzar ahora</a>
+        <!-- Botón para ir a la sección de contacto -->
+      </div>
+
+      <div class="hero-imagen">
+        <!-- Bloque donde se muestra la imagen principal -->
+
+        <img src="img/hero.jpg" alt="Persona entrenando en gimnasio">
+        <!-- Imagen del hero -->
+      </div>
+    </section>
+
+    <section class="servicios" id="servicios">
+      <!-- Sección de servicios -->
+
+      <h2>Nuestros servicios</h2>
+      <!-- Título de la sección -->
+
+      <div class="grid-servicios">
+        <!-- Contenedor de las 3 tarjetas de servicios -->
+
+        <article class="card">
+          <!-- Tarjeta 1 -->
+          <h3>Entrenamiento personal</h3>
+          <p>Rutinas diseñadas de acuerdo a tus objetivos y nivel físico.</p>
+        </article>
+
+        <article class="card">
+          <!-- Tarjeta 2 -->
+          <h3>Asesoría nutricional</h3>
+          <p>Orientación básica para complementar tu proceso de entrenamiento.</p>
+        </article>
+
+        <article class="card">
+          <!-- Tarjeta 3 -->
+          <h3>Clases funcionales</h3>
+          <p>Sesiones dinámicas para mejorar resistencia, fuerza y movilidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="equipo" id="equipo">
+      <!-- Sección donde se muestra al equipo de trabajo -->
+
+      <h2>Nuestro equipo</h2>
+
+      <div class="grid-equipo">
+        <!-- Contenedor de las tarjetas del equipo -->
+
+        <article class="card">
+          <img src="img/coach1.jpg" alt="Coach Marco entrenando">
+          <h3>Coach Marco</h3>
+          <p>Especialista en entrenamiento funcional.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/coach2.jpg" alt="Coach Luis guiando una rutina">
+          <h3>Coach Luis</h3>
+          <p>Especialista en fuerza y acondicionamiento físico.</p>
+        </article>
+
+        <article class="card">
+          <img src="img/coach3.jpg" alt="Coach Daniel en el gimnasio">
+          <h3>Coach Daniel</h3>
+          <p>Especialista en bienestar y hábitos saludables.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <!-- Sección de contacto -->
+
+      <div class="info-contacto">
+        <!-- Parte izquierda con la información de la empresa -->
+
+        <h2>Contáctanos</h2>
+        <p>Estamos listos para ayudarte a comenzar tu cambio físico.</p>
+        <p><strong>Dirección:</strong> Av. Principal 123</p>
+        <p><strong>Teléfono:</strong> 999 999 999</p>
+        <p><strong>Correo:</strong> contacto@codefit.com</p>
+      </div>
+
+      <form class="formulario">
+        <!-- Formulario de contacto -->
+
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" placeholder="Nombre completo">
+
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" placeholder="Correo electrónico">
+
+        <label for="asunto">Asunto</label>
+        <input type="text" id="asunto" placeholder="Asunto">
+
+        <label for="mensaje">Mensaje</label>
+        <textarea id="mensaje" placeholder="Escribe tu mensaje"></textarea>
+
+        <button type="submit" class="btn">Enviar</button>
+        <!-- Botón para enviar el formulario -->
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <!-- Pie de página -->
+    <p>&copy; 2026 CODEFIT - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
