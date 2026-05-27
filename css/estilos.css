@@ -1,246 +1,88 @@
-/* =========================
-   VARIABLES GENERALES
-   Aquí guardamos colores para reutilizarlos
-   ========================= */
 :root {
-  --color-principal: #1d4ed8;   /* Azul principal */
-  --color-secundario: #0f172a;  /* Azul oscuro */
-  --color-fondo: #ffffff;       /* Fondo blanco */
-  --color-suave: #f1f5f9;       /* Fondo gris claro */
-  --color-texto: #222222;       /* Color del texto */
-  --color-blanco: #ffffff;      /* Blanco */
+  --color-principal: #1d4ed8;
+  --color-principal-hover: #163fb3;
+  --color-secundario: #0f172a;
+  --color-fondo-suave: #f8fafc;
+  --color-texto: #222222;
 }
 
-/* =========================
-   RESET GENERAL
-   Elimina espacios automáticos del navegador
-   ========================= */
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-/* =========================
-   ESTILO GENERAL DEL BODY
-   ========================= */
 body {
-  font-family: Arial, sans-serif;              /* Tipo de letra */
-  background-color: var(--color-fondo);        /* Fondo general */
-  color: var(--color-texto);                   /* Color del texto */
-  line-height: 1.6;                            /* Espacio entre líneas */
+  font-family: Arial, sans-serif;
+  color: var(--color-texto);
 }
 
-/* =========================
-   TODAS LAS IMÁGENES
-   ========================= */
-img {
-  width: 100%;         /* La imagen ocupa todo el ancho disponible */
-  display: block;      /* Evita espacios raros debajo de la imagen */
+/* NAVBAR */
+.navbar-brand {
+  font-size: 1.5rem;
+  color: var(--color-principal) !important;
 }
 
-/* =========================
-   HEADER
-   Encabezado con logo, menú y botón
-   ========================= */
-.header {
-  display: flex;                       /* Coloca elementos en fila */
-  justify-content: space-between;      /* Separa logo, menú y botón */
-  align-items: center;                 /* Centra verticalmente */
-  padding: 20px 40px;                  /* Espacio interno */
-  background-color: var(--color-blanco);
+.nav-link {
+  font-weight: 600;
 }
 
-/* =========================
-   LOGO
-   ========================= */
-.logo {
-  font-size: 24px;                     /* Tamaño del texto */
-  font-weight: bold;                   /* Negrita */
-  color: var(--color-principal);       /* Color azul */
-  text-decoration: none;               /* Quita el subrayado del enlace */
+.nav-link:hover {
+  color: var(--color-principal) !important;
 }
 
-/* =========================
-   MENÚ
-   ========================= */
-.menu ul {
-  list-style: none;    /* Quita los puntos de la lista */
-  display: flex;       /* Pone los enlaces en horizontal */
-  gap: 20px;           /* Espacio entre enlaces */
+/* BOTONES */
+.btn-primary {
+  background-color: var(--color-principal);
+  border-color: var(--color-principal);
 }
 
-.menu ul li a {
-  text-decoration: none;               /* Quita subrayado */
-  color: var(--color-texto);           /* Color normal */
-  font-weight: bold;                   /* Texto más fuerte */
+.btn-primary:hover {
+  background-color: var(--color-principal-hover);
+  border-color: var(--color-principal-hover);
 }
 
-.menu ul li a:hover {
-  color: var(--color-principal);       /* Cambia de color al pasar el mouse */
+/* HERO */
+.hero-section {
+  background-color: var(--color-fondo-suave);
 }
 
-/* =========================
-   BOTÓN GENERAL
-   ========================= */
-.btn {
-  background-color: var(--color-principal);   /* Fondo azul */
-  color: var(--color-blanco);                 /* Texto blanco */
-  text-decoration: none;                      /* Sin subrayado */
-  padding: 10px 18px;                         /* Espaciado interno */
-  border-radius: 8px;                         /* Bordes redondeados */
-  display: inline-block;                      /* Permite dar tamaño y padding */
-  border: none;                               /* Quita borde */
-  transition: background-color 0.3s, transform 0.3s;
-  /* Hace suave el cambio de color y tamaño */
-}
-
-.btn:hover {
-  background-color: #163fb3;                  /* Azul más oscuro */
-  transform: scale(1.05);                     /* Crece un poco */
-}
-
-/* =========================
-   HERO
-   Sección principal con 2 columnas
-   ========================= */
-.hero {
-  display: grid;                              /* Usamos grid */
-  grid-template-columns: 1fr 1fr;             /* Dos columnas iguales */
-  gap: 30px;                                  /* Espacio entre columnas */
-  align-items: center;                        /* Centra verticalmente */
-  padding: 60px 40px;                         /* Espacio interno */
-  background-color: var(--color-suave);       /* Fondo claro */
-}
-
-/* Título del hero */
-.hero-texto h1 {
-  font-size: 40px;
-  margin-bottom: 20px;
-  color: var(--color-secundario);
-}
-
-/* Párrafo del hero */
-.hero-texto p {
-  margin-bottom: 20px;
-  max-width: 500px;   /* Limita el ancho para que se lea mejor */
-}
-
-/* Imagen del hero */
-.hero-imagen img {
-  border-radius: 12px; /* Bordes redondeados */
-  height: 400px;       /* Altura fija */
-  object-fit: cover;   /* La imagen se ajusta sin deformarse */
-}
-
-/* =========================
-   SECCIONES GENERALES
-   ========================= */
-.servicios,
-.equipo,
-.contacto {
-  padding: 60px 40px;
-}
-
-/* Títulos de secciones */
-.servicios h2,
-.equipo h2,
-.contacto h2 {
-  text-align: center;                  /* Centra el título */
-  margin-bottom: 30px;                 /* Espacio inferior */
-  color: var(--color-secundario);
-}
-
-/* =========================
-   GRID DE SERVICIOS Y EQUIPO
-   ========================= */
-.grid-servicios,
-.grid-equipo {
-  display: grid;                               /* Activa grid */
-  grid-template-columns: repeat(3, 1fr);      /* 3 columnas iguales */
-  gap: 20px;                                   /* Espacio entre tarjetas */
-}
-
-/* =========================
-   IMÁGENES DEL EQUIPO
-   ========================= */
-.grid-equipo .card img {
+.hero-img {
+  height: 400px;
+  object-fit: cover;
   width: 100%;
-  height: 320px;
-  object-fit: cover;   /* Recorta sin deformar */
-  border-radius: 10px;
 }
 
-/* =========================
-   TARJETAS
-   ========================= */
-.card {
-  background-color: var(--color-blanco);
-  padding: 20px;
+/* TARJETAS */
+.servicio-card,
+.equipo-card,
+.contacto-box {
   border-radius: 12px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); /* Sombra suave */
-  transition: transform 0.3s, box-shadow 0.3s;
 }
 
-.card:hover {
-  transform: translateY(-6px);                /* Sube un poco */
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12); /* Más sombra */
-}
-
-.card h3 {
-  margin: 15px 0 10px;
+.servicio-card h3,
+.equipo-card h3 {
   color: var(--color-principal);
 }
 
-.card p {
-  line-height: 1.7;
+.servicio-card,
+.equipo-card {
+  transition: transform 0.3s, box-shadow 0.3s;
 }
 
-/* =========================
-   CONTACTO
-   Sección con 2 columnas
-   ========================= */
-.contacto {
-  display: grid;
-  grid-template-columns: 1fr 1fr;   /* Una columna para info y otra para form */
-  gap: 30px;
-  background-color: var(--color-suave);
+.servicio-card:hover,
+.equipo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12) !important;
 }
 
-/* Párrafos de la información de contacto */
-.info-contacto p {
-  margin-bottom: 10px;
+/* IMÁGENES DEL EQUIPO */
+.img-equipo {
+  height: 320px;
+  object-fit: cover;
 }
 
-/* =========================
-   FORMULARIO
-   ========================= */
-.formulario {
-  display: flex;
-  flex-direction: column;   /* Coloca los campos uno debajo del otro */
-  gap: 15px;                /* Espacio entre campos */
+/* FORMULARIO */
+.form-control:focus {
+  border-color: var(--color-principal);
+  box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.15);
 }
 
-.formulario input,
-.formulario textarea {
-  padding: 12px;
-  border: 1px solid #cccccc;
-  border-radius: 8px;
-  font-size: 16px;
-}
-
-/* Solo para el textarea */
-.formulario textarea {
-  resize: none;     /* Evita que el usuario cambie el tamaño */
-  height: 120px;
-}
-
-/* =========================
-   FOOTER
-   ========================= */
+/* FOOTER */
 .footer {
-  text-align: center;
-  padding: 20px;
-  background-color: var(--color-secundario);
-  color: var(--color-blanco);
+  margin-top: 0;
 }
